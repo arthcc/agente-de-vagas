@@ -31,6 +31,18 @@ O app do Muse ainda não tem um botão oficial para instalar skills, por isso o 
 3. Conecte o Claude in Chrome para usar seu navegador já logado.
 4. Anexe seu currículo e escreva: `rodar vagas`
 
+### Instalar com um prompt
+
+No Claude Code ou em outro agente que leia `SKILL.md` e tenha acesso ao terminal, cole:
+
+```text
+Olhe este repositório e instale a skill agente-de-vagas para mim: https://github.com/arthcc/agente-de-vagas
+```
+
+Depois, abra uma nova sessão, anexe seu currículo e escreva: `rodar vagas`
+
+### Instalar pelo terminal
+
 No Claude Code, copie a pasta para `~/.claude/skills/`:
 
 ```bash
